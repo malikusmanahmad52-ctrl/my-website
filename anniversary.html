@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Anniversary ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+background:linear-gradient(135deg,#ff4e8a,#ff7eb3,#ffc0cb);
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+#loginPage{
+width:100%;
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.box{
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(15px);
+
+padding:35px;
+
+border-radius:25px;
+
+width:90%;
+
+max-width:380px;
+
+text-align:center;
+
+color:white;
+
+z-index:2;
+
+}
+
+.box h1{
+
+margin-bottom:15px;
+
+}
+
+.box p{
+
+margin-bottom:20px;
+
+}
+
+input{
+
+width:100%;
+
+padding:14px;
+
+border:none;
+
+border-radius:12px;
+
+font-size:18px;
+
+text-align:center;
+
+outline:none;
+
+}
+
+button{
+
+margin-top:20px;
+
+padding:14px 35px;
+
+border:none;
+
+border-radius:35px;
+
+background:white;
+
+color:#ff2d75;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+}
+
+#error{
+
+margin-top:15px;
+
+font-weight:bold;
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:22px;
+
+animation:float 8s linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:1;
+
+}
+
+}
+
+.teddy{
+
+font-size:65px;
+
+margin-bottom:15px;
+
+animation:kiss 2s infinite alternate;
+
+}
+
+@keyframes kiss{
+
+from{
+
+transform:scale(1);
+
+}
+
+to{
+
+transform:scale(1.08);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="loginPage">
+
+<div class="box">
+
+<div class="teddy">
+
+🧸💋🧸
+
+</div>
+
+<h1>
+
+❤️ Welcome Kiran ❤️
+
+</h1>
+
+<p>
+
+A Special Surprise Is Waiting For You
+
+</p>
+
+<input
+
+type="password"
+
+id="password"
+
+placeholder="Enter Password">
+
+<button onclick="checkPassword()">
+
+Unlock ❤️
+
+</button>
+
+<div id="error"></div>
+
+</div>
+
+</div>
+<div id="mainPage" style="display:none;width:100%;height:100%;justify-content:center;align-items:center;flex-direction:column;">
+
+<h1 style="color:white;font-size:50px;">
+❤️ Happy Anniversary ❤️
+</h1>
+
+<h2 style="color:white;margin-top:10px;">
+Usman ❤️ Kiran
+</h2>
+
+<p style="color:white;font-size:20px;margin-top:15px;">
+Every second with you is my favorite memory. ❤️
+</p>
+
+<div id="counter"
+style="
+color:white;
+font-size:25px;
+font-weight:bold;
+margin-top:25px;
+text-align:center;
+">
+
+Loading...
+
+</div>
+
+<div style="display:flex;gap:45px;margin-top:55px;">
+
+<div class="envelope" onclick="openLetter(1)"></div>
+
+<div class="envelope" onclick="openLetter(2)"></div>
+
+<div class="envelope" onclick="openLetter(3)"></div>
+
+</div>
+
+</div>
+
+<style>
+
+.envelope{
+
+width:120px;
+height:85px;
+background:white;
+border-radius:8px;
+position:relative;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+}
+
+.envelope:hover{
+
+transform:translateY(-10px) scale(1.08);
+
+}
+
+.envelope::before{
+
+content:"❤️";
+position:absolute;
+top:-35px;
+left:50%;
+transform:translateX(-50%);
+font-size:28px;
+
+}
+
+.envelope::after{
+
+content:"";
+position:absolute;
+top:0;
+left:0;
+border-left:60px solid transparent;
+border-right:60px solid transparent;
+border-top:45px solid #ececec;
+
+}
+
+</style>
+<!-- Letter 1 -->
+<div class="popup" id="letter1">
+
+<h2>💌 Dear Kiran, Meri Jaan ❤️</h2>
+
+<p>
+
+The day has come again...<br><br>
+
+The day when we became each other's. ❤️<br><br>
+
+That day will always be one of the best days of my life.<br><br>
+
+Aaj phir wohi tareekh hai meri jaan...
+Main sirf itna kehna chahta hoon... ❤️<br><br>
+
+👀 Meri jaan ho tum.<br><br>
+
+🫂 Meri sukh dukh ki saathi ho tum.<br><br>
+
+🌸 Mera sukoon ho, mera chain ho tum.<br><br>
+
+💖 Har raat meri neend mein aane wala sab se khoobsurat khwab ho tum.<br><br>
+
+🥀 Abhi thori si mushkil hai meri jaan...<br><br>
+
+❤️ Lekin ek din aisa zaroor aayega jab hum dono ek doosre ko gale laga kar yeh saare faaslay hamesha ke liye mita denge.<br><br>
+
+Happy Anniversary My Love ❤️
+
+</p>
+
+<button onclick="closeLetter(1)">Close ❤️</button>
+
+</div>
+
+<!-- Letter 2 -->
+
+<div class="popup" id="letter2">
+
+<h2>💌 My Promise ❤️</h2>
+
+<p>
+
+🛡️ Main hamesha tumhare saath rahunga.<br><br>
+
+🫂 Main hamesha tumhein protect karunga.<br><br>
+
+❤️ Tum par kabhi koi aanch nahi aane dunga.<br><br>
+
+🌹 Tumhari har muskurahat meri khushi hai.<br><br>
+
+🥹 Tumhare har aansu se pehle main khud toot jaunga.<br><br>
+
+💖 Main hamesha tumhare nakhre uthaoonga meri jaan.<br><br>
+
+🌸 Chahe waqt kitna bhi badal jaye...
+
+Mera pyaar kabhi nahi badlega.
+
+</p>
+
+<button onclick="closeLetter(2)">Close ❤️</button>
+
+</div>
+
+<!-- Letter 3 -->
+
+<div class="popup" id="letter3">
+
+<h2>💌 Forever ❤️</h2>
+
+<p>
+
+🤍 Agar zindagi mujhe dobara jeene ka mauka de...
+
+Main har baar sirf tumhein hi chununga. ❤️<br><br>
+
+🌍 Meri duniya tum se shuru hoti hai aur tum par hi khatam hoti hai.<br><br>
+
+✨ Tum meri dua ho...
+
+Tum meri taqat ho...
+
+Tum meri muskurahat ki wajah ho...<br><br>
+
+💖 Har mushkil ka saamna hum saath mil kar karenge.<br><br>
+
+🌹 Bas ek hi khwahish hai...
+
+Ek din hum dono saath baith kar muskura kar kahenge...
+
+❤️ We Made It... Together ❤️
+
+</p>
+
+<button onclick="closeLetter(3);showFinalPage();">
+
+Finish ❤️
+
+</button>
+
+</div>
+
+<style>
+
+.popup{
+
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+color:#333;
+width:90%;
+max-width:650px;
+padding:30px;
+border-radius:20px;
+max-height:80vh;
+overflow:auto;
+z-index:999;
+
+}
+
+.popup h2{
+
+text-align:center;
+color:#ff2d75;
+
+}
+
+.popup button{
+
+margin-top:25px;
+background:#ff2d75;
+color:white;
+
+}
+
+</style>
+<!-- Final Surprise Page -->
+
+<div id="finalPage" style="
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#ff99cc,#ffd6e8,#fff0f5);
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+z-index:5000;
+overflow:hidden;
+">
+
+<h1 style="
+font-size:70px;
+color:#ff0066;
+text-shadow:0 0 20px white;
+">
+❤️ I LOVE YOU ❤️
+</h1>
+
+<h2 style="
+font-size:45px;
+color:#ff2d75;
+margin-top:20px;
+">
+MERI JAAN ❤️
+</h2>
+
+<p style="
+font-size:32px;
+margin-top:35px;
+color:#d63384;
+font-weight:bold;
+">
+
+🥺 I MISS YOU MERI JAAN 🥺
+
+</p>
+
+<p style="
+margin-top:30px;
+font-size:22px;
+color:#444;
+line-height:40px;
+">
+
+No matter how far we are today... ❤️<br>
+
+One day we'll hug each other forever. 🌹<br><br>
+
+Forever Yours ❤️<br>
+
+<b>Usman</b>
+
+</p>
+
+</div>
+
+<script>
+
+// Password
+
+function checkPassword(){
+
+let pass=document.getElementById("password").value;
+
+if(pass=="1903"){
+
+document.getElementById("loginPage").style.display="none";
+
+document.getElementById("mainPage").style.display="flex";
+
+updateCounter();
+
+}else{
+
+document.getElementById("error").innerHTML="❌ Wrong Password";
+
+}
+
+}
+
+// Letters
+
+function openLetter(no){
+
+document.getElementById("letter"+no).style.display="block";
+
+}
+
+function closeLetter(no){
+
+document.getElementById("letter"+no).style.display="none";
+
+}
+
+// Final Page
+
+function showFinalPage(){
+
+document.getElementById("letter3").style.display="none";
+
+document.getElementById("mainPage").style.display="none";
+
+document.getElementById("finalPage").style.display="flex";
+
+}
+
+// Counter
+
+const anniversary=new Date("March 19,2025 00:00:00");
+
+function updateCounter(){
+
+const now=new Date();
+
+let diff=now-anniversary;
+
+let days=Math.floor(diff/(1000*60*60*24));
+
+diff%=1000*60*60*24;
+
+let hours=Math.floor(diff/(1000*60*60));
+
+diff%=1000*60*60;
+
+let minutes=Math.floor(diff/(1000*60));
+
+diff%=1000*60;
+
+let seconds=Math.floor(diff/1000);
+
+document.getElementById("counter").innerHTML=
+
+`❤️ Together Since 19 March 2025 ❤️<br><br>
+
+💖 ${days} Days<br>
+
+🕒 ${hours} Hours<br>
+
+⏰ ${minutes} Minutes<br>
+
+💕 ${seconds} Seconds`;
+
+}
+
+setInterval(updateCounter,1000);
+
+// Floating Hearts
+
+for(let i=0;i<45;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.className="heart";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*30)+"px";
+
+heart.style.animationDuration=(5+Math.random()*8)+"s";
+
+heart.style.animationDelay=(Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+// Falling Flowers
+
+setInterval(function(){
+
+let flower=document.createElement("div");
+
+flower.innerHTML="🌸";
+
+flower.style.position="fixed";
+
+flower.style.left=Math.random()*100+"vw";
+
+flower.style.top="-50px";
+
+flower.style.fontSize=(20+Math.random()*25)+"px";
+
+flower.style.zIndex="6000";
+
+flower.style.transition="7s linear";
+
+document.body.appendChild(flower);
+
+setTimeout(()=>{
+
+flower.style.top="110vh";
+
+},100);
+
+setTimeout(()=>{
+
+flower.remove();
+
+},7000);
+
+},400);
+
+</script>
+
+</body>
+</html>
